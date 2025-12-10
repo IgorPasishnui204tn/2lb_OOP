@@ -1,0 +1,16 @@
+#include "FileName.h"
+#include <iostream>
+
+int main() {
+    Goods g;
+    g.Init("Phone", "2025-01-10", 15000, 3, 42);
+    g.Display();
+
+    g.changePrice(16000);
+    g.increase(2);
+    g.decrease(1);
+
+    std::cout << g.toString();
+
+    return 0;
+}
